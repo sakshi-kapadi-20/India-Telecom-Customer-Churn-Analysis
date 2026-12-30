@@ -1,12 +1,12 @@
-#📊 India Telecom Customer Churn & Retention Analysis
+# 📊 India Telecom Customer Churn & Retention Analysis
 
-##📌 Project Overview
+## 📌 Project Overview
 
 This project focuses on analyzing customer churn and retention patterns using a synthetic Indian telecom customer dataset.
 
 The objective is to understand customer behavior, identify churn patterns, compare telecom providers, and present meaningful business insights through data analysis and interactive dashboards.
 
-##🎯 Project Objectives
+## 🎯 Project Objectives
 
 - Analyze overall customer churn and retention.
 - Compare churn across telecom providers.
@@ -15,28 +15,28 @@ The objective is to understand customer behavior, identify churn patterns, compa
 - Explore customer patterns based on internet services.
 - Build interactive Power BI dashboards.
 
-##🛠️ Tools & Technologies
+## 🛠️ Tools & Technologies
 
 - Microsoft Excel – Data Cleaning and Basic Analysis
 - SQL (PostgreSQL) – Data Querying and Analysis
 - Python – Exploratory Data Analysis (EDA)
 - Power BI – Interactive Dashboard Development
 
-##Python Libraries:
+## Python Libraries:
 
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
 
-##📂 Project Workflow
+## 📂 Project Workflow
 
 1. Excel: Performed data cleaning and basic analysis.
 2. SQL: Used SQL queries to analyze customer churn patterns.
 3. Python: Performed exploratory data analysis and created visualizations.
 4. Power BI: Developed interactive dashboards to present key findings.
 
-##📊 Power BI Dashboard
+## 📊 Power BI Dashboard
 
 The Power BI report contains three pages:
 
@@ -65,7 +65,7 @@ The Power BI report contains three pages:
 - Customer Churn Reasons Distribution
 - Key Findings
 
-##📸 Dashboard Screenshots
+## 📸 Dashboard Screenshots
 
 **Overview Dashboard**
 
@@ -79,7 +79,7 @@ Customer Analysis
 
 ![Executive Summary](Executive_Summary.png)
 
-##📈 Key Project Metrics
+## 📈 Key Project Metrics
 
 Metric| Value
 Total Customers| 2,026
@@ -88,7 +88,7 @@ Retained Customers| 1,712
 Churn Rate| 15.50%
 Retention Rate| 84.50%
 
-##💡 Key Findings
+## 💡 Key Findings
 
 - Overall customer churn rate is 15.50%.
 - Customer retention rate is 84.50%.
@@ -106,10 +106,10 @@ Retention Rate| 84.50%
 - "Customer_Analysis.png" – Customer analysis screenshot
 - "Executive_Summary.png" – Executive summary screenshot
 
-##📌 Dataset Disclaimer
+## 📌 Dataset Disclaimer
 
 This project uses a synthetic practice dataset created for learning and portfolio demonstration purposes. It does not represent actual customer data or findings from any real telecom company.
 
-👩‍💻 Author
+## 👩‍💻 Author
 
 Data Analyst | Excel | SQL | Python | Power BI
