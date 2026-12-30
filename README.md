@@ -67,17 +67,17 @@ The Power BI report contains three pages:
 
 📸 Dashboard Screenshots
 
-Overview Dashboard
+###Overview Dashboard
 
-"Overview Dashboard" (Overview_Dashboard.png)
+![Overview Dashboard](Overview_Dashboard.png)
 
 Customer Analysis
 
-"Customer Analysis" (Customer_Analysis.png)
+![Customer Analysis](Customer_Analysis.png)
 
 Executive Summary
 
-"Executive Summary" (Executive_Summary.png)
+![Executive Summary](Executive_Summary.png)
 
 📈 Key Project Metrics
 
